@@ -2,7 +2,7 @@
 
 > Premium organizational products e-commerce platform built for Unique Organizers, a real business in Nairobi. A full-stack storefront with an admin panel, real-time order tracking, and WhatsApp-integrated checkout.
 
-This is one of two projects I've built that's currently in active use by a real business. Unique Organizers lets customers browse, wishlist, and purchase home and office organizational products, with orders processed through WhatsApp rather than a traditional card checkout, which matches how Kenyan consumers are used to shopping online.
+This is one of four projects I've built that's currently in active use by a real business. Unique Organizers lets customers browse, wishlist, and purchase home and office organizational products, with orders processed through WhatsApp rather than a traditional card checkout, which matches how Kenyan consumers are used to shopping online.
 
 ## What it does
 
